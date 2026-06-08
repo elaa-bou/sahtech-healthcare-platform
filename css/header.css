@@ -1,0 +1,119 @@
+/*ajouter par moiiiiii*/
+.Accueil ,.pharmacie ,.panier{
+  padding: 12px 16px;
+  color: #242945;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.partie_1 {
+    display: flex;
+    justify-content: space-between; /* espace entre logo et menu */
+    align-items: center; /* centrage vertical */
+    height: 80px;
+    background-color: #f5f5f5;
+    width: 100%;
+    position:sticky;
+    z-index: 3;
+}
+
+.logo img {
+    height:50px; /* taille propre */
+    padding-left: 15px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px; /* espace entre les liens */
+    align-items: center;
+    padding-right: 15px;
+}
+
+ .nav-links>.Accueil,.pharmacie,.panier{
+    text-decoration: none;
+    color: #333;
+    }
+.nav-links>.Accueil:hover,.pharmacie:hover,.panier:hover{
+    color:#1CC6B7;
+    transition:0.15s;
+}
+.nav-links>.Accueil:active,.pharmacie:active,.panier:active{
+    opacity:0.7;
+    transition:0.15s;
+}
+.btn-primary:hover{
+    color:#f5f5f5;
+    transition:0.15s;
+}
+.btn-primary:active{
+    background-color: #1CC6B7;
+    transition:0.15s;
+    box-shadow: 0px 5px 11px rgba(0,0,0,0.4);
+}
+
+
+/*ajouter par moiiiiii*/
+.btn-primary {
+  background: #158fa2;
+  text-decoration: none;
+  color: aliceblue;
+  border: none;
+  border-radius: 8px;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  padding: 10px 20px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 0 4px 12px #14A3A6;
+}
+/* ================= MOBILE ================= */
+@media screen and (max-width: 768px) {
+
+  .partie_1 {
+    flex-direction: column; /* empiler logo + menu */
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .logo img {
+    height: 40px;
+    padding-left: 0;
+  }
+
+  .nav-links {
+    flex-wrap: wrap; /* permet retour à la ligne */
+    justify-content: center;
+    gap: 15px;
+    padding: 10px 0;
+  }
+
+  .Accueil, .pharmacie, .panier {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+
+  .btn-primary {
+    padding: 8px 14px;
+    font-size: 0.8rem;
+  }
+}
+
+
+/* ================= TABLETTE ================= */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .logo img {
+    height: 45px;
+  }
+
+  .Accueil, .pharmacie, .panier {
+    font-size: 15px;
+  }
+
+  .btn-primary {
+    padding: 9px 16px;
+  }
+}

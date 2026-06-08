@@ -1,0 +1,62 @@
+
+
+/* Section principale */
+.partie_3_e {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 80px 20px;
+}
+
+/* Carte */
+.service-card_e{
+    text-align: center;
+    cursor: pointer;
+}
+
+/* Icône */
+.icon2_e {
+    width: 120px;
+    height: 120px;
+    background-color: #dce9e7;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+    margin-left:18px;
+}
+
+/* Effet hover */
+.icon2_e:hover  {
+    color: white;
+    transform: translateY(-8px);
+}
+
+/* Texte */
+.service-card_e a {
+    font-size: 18px;
+    color: #444;
+    font-weight: 500;
+    text-decoration: none;
+}
+.service-card_e a:hover{
+        transition: 0.3s ease;
+
+    color:rgb(27, 143, 132);
+}
+
+/* Mot "Espace" sélectionné */
+.service-card_e span {
+    background-color: #2f66d0;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.service-card_e img{
+    height:40px;
+    width: 40px;
+}

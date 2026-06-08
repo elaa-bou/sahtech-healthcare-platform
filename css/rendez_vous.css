@@ -1,0 +1,169 @@
+.container_total{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+/* Cercles décoratifs */
+.container_total::before,
+.container_total::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgb(42, 191, 191);
+    opacity: 0.15;
+    animation: float 8s ease-in-out infinite;
+}
+
+/* Cercle gauche */
+.container_total:before {
+    width: 400px;
+    height: 400px;
+    left: -150px;
+    top: -100px;
+}
+
+/* Cercle droite */
+.container_total::after {
+    width: 350px;
+    height: 350px;
+    right: -120px;
+    bottom: -120px;
+}
+
+/* Animation douce */
+@keyframes float {
+    0% {
+        transform: translateY(5px);
+    }
+    50% {
+        transform: translateY(20px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+.container_rd{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 850px;
+    width: 100%;
+    margin-bottom: 24px;
+
+}
+.titre_rd{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+}
+.container_rd h1 {
+     padding-left: 2px;
+      color:rgb(13, 43, 42);
+      font-weight: 700;
+      font-size: 18px;
+      border-left: 4px rgb(27, 143, 132) solid;
+    }
+.nb_demande {
+      font-size: 14px;
+      font-weight: 700;
+      color:rgb(27, 143, 132);
+    }
+.liste_demande{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    }
+.demande_card{
+    margin-top: 0px;
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    border-radius: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding: 10px 15px 10px;
+    border:rgb(231, 249, 249) solid ;
+}
+
+.demande_card:hover { 
+    transform: translateY(-2px); }
+
+  .patient-avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 15px;
+      color: white;
+      flex-shrink: 0;/*flex-shrink contrôle la capacité d’un élément à rétrécir si le conteneur n’a pas assez d’espace.*/
+
+    }
+
+ .demande-info h4 {
+      font-weight: 700;
+      font-size:16px;
+      margin-bottom: 7px;
+    }
+    .demande-meta {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+   .demande-meta span {
+      font-size: 13px;
+      color: rgb(143, 168, 167);
+    }
+
+     .demande-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn-accepter-e {
+      padding: 9px 22px;
+      border-radius: 8px;
+      border: 1.5px solid rgb(0, 179, 164);
+      background: transparent;
+      color: rgb(0, 179, 164);
+      font-weight: 600;
+      font-size: 13px;
+      text-decoration: none;
+      text-align: center;
+      transition: all  0.15s;
+      cursor: pointer;
+    }
+    .btn-refuser-e {
+      padding: 9px 22px;
+      border-radius: 8px;
+      border: 1.5px solid rgb(239, 68, 68);
+      background: transparent;
+      color: rgb(239, 68, 68);
+      font-weight: 600;
+      font-size: 13px;
+      text-decoration: none;
+      text-align: center;
+      transition: all  .15s;
+      cursor: pointer;
+    }
+
+    .btn-accepter-e:hover{
+    background-color:rgb(0, 179, 164);;
+    color: rgb(233, 243, 243);
+    opacity:0.8;
+}
+
+.btn-refuser-e:hover{
+    background-color:rgb(239, 68, 68);
+    color: rgb(233, 243, 243);
+    opacity:0.8;
+}

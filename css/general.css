@@ -1,0 +1,26 @@
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+
+    .partie_1,
+    .nav-links,
+    .partie_2_contenu,
+    .partie_3_e,
+    .cards-container_e,
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .phot_centre {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .phot_centre img {
+        width: 100%;
+    }
+
+}
